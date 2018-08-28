@@ -8,6 +8,6 @@ _Other resources:_
 
 * [credibilitycoalition.org](https://credibilitycoalition.org)
 
-* [@credcoalition](https://twitter.com/credcoalition
+* [@credcoalition](https://twitter.com/credcoalition)
 
 * Browse the site FAQ
