@@ -1,0 +1,1 @@
+Our first microgrant round calls for contributions to our indicator and data resources took place in July and August 2018. More information can be found [here](https://docs.google.com/document/d/1b5mXR-QRdxyUvOXNs7lXfaIViuZBUellE0NYF-yb_Uo/edit)
