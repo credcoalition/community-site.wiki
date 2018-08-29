@@ -1,6 +1,6 @@
 * [Home](https://github.com/credcoalition/community-site/wiki)
 * [About](https://github.com/credcoalition/community-site/wiki/About)
    * [Getting Started](https://github.com/credcoalition/community-site/wiki/Getting-Started)
-   * Policies
+   * [Policies](https://github.com/credcoalition/community-site/wiki/Policies)
 * [Research](https://github.com/credcoalition/community-site/wiki/Research)
    * [Outline](https://github.com/credcoalition/community-site/wiki/Community-Outline)
