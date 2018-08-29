@@ -4,4 +4,4 @@
    * [Policies](https://github.com/credcoalition/community-site/wiki/Policies)
 * [Research](https://github.com/credcoalition/community-site/wiki/Research)
    * [Outline](https://github.com/credcoalition/community-site/wiki/Community-Outline)
-   * [Resources and Brainstorming](https://github.com/credcoalition/community-site/wiki/Resources-and-Brainstorming)
+   * [Resources](https://github.com/credcoalition/community-site/wiki/Resources)
