@@ -71,11 +71,5 @@ Meedan and Hacks/Hackers, leaders of the Credibility Coalition project, agree to
 
 # Researcher Code of Conduct (under development)
 
-
-**Current resources:**
-
-* FAT* Conference guidelines: Papers that (1) describe experiments with users and/or deployed systems (e.g., websites or apps), or that (2) rely on sensitive user data (e.g., social network information), must follow basic precepts of ethical research and subscribe to community norms. These include: respect for privacy, secure storage of sensitive data, voluntary and informed consent if users are placed at risk, avoiding deceptive practices when not essential, beneficence (maximizing the benefits to an individual or to society while minimizing harm to the individual), risk mitigation, and post-hoc disclosure of audits. When appropriate, authors are encouraged to include a subsection describing these issues. Authors may want to consult the [Menlo Report](http://www.caida.org/publications/papers/2012/menlo_report_actual_formatted/) for further information on ethical principles, the [Allman/Paxson IMC'07 paper](http://conferences.sigcomm.org/imc/2007/papers/imc80.pdf) for guidance on ethical data sharing, and the [Sandvig et al. '14 paper](http://www-personal.umich.edu/~csandvig/research/Auditing%20Algorithms%20--%20Sandvig%20--%20ICA%202014%20Data%20and%20Discrimination%20Preconference.pdf) on the ethics of algorithm audits.
-* ACM code of ethics: [https://ethics.acm.org/](https://ethics.acm.org/)
-* WHO ethics committee review: [http://www.who.int/ethics/review-committee/guidelines/en/](http://www.who.int/ethics/review-committee/guidelines/en/)
-
+_see brainstorming under [Resources](https://github.com/credcoalition/community-site/wiki/Resources)_
 
