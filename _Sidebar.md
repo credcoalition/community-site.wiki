@@ -6,5 +6,6 @@
 * [Research](https://github.com/credcoalition/community-site/wiki/Research)
    * [Outline](https://github.com/credcoalition/community-site/wiki/Community-Outline)
    * [Resources](https://github.com/credcoalition/community-site/wiki/Resources)
+   * [Microgrants](https://github.com/credcoalition/community-site/wiki/Microgrants)
 * Annotation
 * Working Groups
