@@ -33,6 +33,8 @@ We use the CredCo Slack for ongoing communications during the week. Visit https:
     #credco-anno-platforms Discussing new/existing annotation platforms for our work
     #weekly-meeting        Updates on/suggestions for our weekly meetings
 
+**NOTE**: Please make sure your Slack username reflects your organizational or personal affiliation (e.g., connie-credco). 
+
 **Email**
 We keep emails to a minimum and do not maintain an active mailing list at this time. All our primary comms are on Slack.
 
