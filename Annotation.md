@@ -1,6 +1,6 @@
 We are always looking for folks to annotate articles for us. This is a key element of our work and is absolutely essential in accomplishing our overall goals. 
 
-A brief description of what we're looking for is below. Interested? Please reach out to Dwight Knell at dwight@meedan.com. 
+A brief description of what we're looking for is below. Interested? Please fill out [this survey](https://goo.gl/forms/OZexZBgrsn9o1lFh2) and reach out to Dwight Knell at dwight@meedan.com. 
 
 ------------------
 
