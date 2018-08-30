@@ -43,11 +43,11 @@ We encourage members to write up thoughts/reflections/ideas for the MisinfoCon b
 
 **Members**
 _Credibility Coalition Project Leads - Slack Handles_
-An Xiao Mina		@An Xiao Mina
-Ed Bice		        @Ed-Meedan/Credco
-Jenny 8. Lee		@Jennifer 8. Lee
-Dwight Knell		@dwight
-Connie Moon Sehat	@connie-credco
+* An Xiao Mina - @An Xiao Mina
+* Ed Bice - @Ed-Meedan/Credco
+* Jenny 8. Lee - @Jennifer 8. Lee
+* Dwight Knell - @dwight
+* Connie Moon Sehat - @connie-credco
 
 **Communications Resources**
 Our web site (includes boilerplate language): www.credibilitycoalition.org
