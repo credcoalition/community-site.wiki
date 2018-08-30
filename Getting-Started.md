@@ -41,3 +41,14 @@ We keep emails to a minimum and do not maintain an active mailing list at this t
 **Blog**
 We encourage members to write up thoughts/reflections/ideas for the MisinfoCon blog at https://misinfocon.com/. Please contact An Xiao Mina (an@meedan.com) or Dwight Knell (dwight@meedan.com) with ideas.
 
+**Members**
+_Credibility Coalition Project Leads - Slack Handles_
+An Xiao Mina		@An Xiao Mina
+Ed Bice		        @Ed-Meedan/Credco
+Jenny 8. Lee		@Jennifer 8. Lee
+Dwight Knell		@dwight
+Connie Moon Sehat	@connie-credco
+
+**Communications Resources**
+Our web site (includes boilerplate language): www.credibilitycoalition.org
+[Public slides](https://docs.google.com/presentation/d/1Hs36ayJ3kPgGVNVKjCLRoCqi6fcjdrbb5Bgft7Xoxp8/edit?ts=5b17f85d#slide=id.g36787d2379_0_5)
