@@ -1,2 +1,2 @@
-![Credibility Coalition, a project of Meedan and Hacks/Hackers](https://github.com/credcoalition/community-site/blob/master/images/credco-light-small.png)
+![Credibility Coalition, a project of Meedan and Hacks/Hackers](https://github.com/credcoalition/community-site/blob/master/images/credco-light-xsmall.png)
 <div style="text-align: right">questions? hello@credibilitycoalition.org</div>
