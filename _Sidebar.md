@@ -9,5 +9,5 @@
    * [Resources](https://github.com/credcoalition/community-site/wiki/Resources)
    * [Microgrants](https://github.com/credcoalition/community-site/wiki/Microgrants)
 * [Annotation](https://github.com/credcoalition/community-site/wiki/Annotation)
-* [Working Groups] (https://github.com/credcoalition/community-site/wiki/Working-Groups)
+* [Working Groups](https://github.com/credcoalition/community-site/wiki/Working-Groups)
 * [How to Help](https://github.com/credcoalition/community-site/wiki/How-to-Help)
