@@ -41,6 +41,7 @@ You need a charter, with these elements:
 * A chair/co-chair willing to do this for the 6-month stretch who can help run regular meetings (2x month?), organize people, and ensure notes are taken.
 
 Co-chairs:
+* Are responsible for and get to provide the overall direction of the group, based on an open participant model.
 * Confer at least twice a month with community research lead on progress and protocol. 
 * Available with email/Slack for questions from CredCo and group itself.
 * Update the larger group at least twice a month during the weekly CredCo call.
