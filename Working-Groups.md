@@ -60,7 +60,9 @@ Lovely! Propose it.
 
 **Q: What if i want to be part of more than one working group?**
 
-That’s nice to know that you are so interested. And it's fine to listen in to the groups.  However, it is a bit of a commitment to be involved in a working group, so for this first go-round, we ask you to choose one to be connected with officially -- which you'll sign on officially with your chairs, by the way.  
+That’s nice to know that you are so interested. And it's fine to listen into Slack working groups if the chair of the working group is ok with it -- lots of folks can be distracting, so thanks for your understanding.  
+
+However, it is a bit of a commitment to be involved in a working group, so for this first go-round, we ask you to choose one to be connected with officially -- which you'll sign on officially with your chairs, by the way.   
 
 (You can also ask Connie if there's special consideration possible.)
 
