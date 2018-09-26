@@ -12,7 +12,9 @@ One of the ways that we like to accomplish things is through our working groups,
 
 * _Economics of Misinformation_ 
 
-* _Do Indicators Translate?_  (English and Spanish)
+* _Do Indicators Translate?_  (English and Spanish) 
+
+* _Credibility Literacy 101_
 
 * _Analysing Images and Memes_ 
 
