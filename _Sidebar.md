@@ -11,4 +11,4 @@
 * [Annotation](https://github.com/credcoalition/community-site/wiki/Annotation)
 * [Working Groups](https://github.com/credcoalition/community-site/wiki/Working-Groups)
 * [How to Help](https://github.com/credcoalition/community-site/wiki/How-to-Help)
-* [Policies] (https://github.com/credcoalition/community-site/wiki/Credibility-Coalition-Policy:-Use-of-the-CredCo-Name)
+* [Policies](https://github.com/credcoalition/community-site/wiki/Credibility-Coalition-Policy:-Use-of-the-CredCo-Name)
