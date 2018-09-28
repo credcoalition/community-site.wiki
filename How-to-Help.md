@@ -8,7 +8,7 @@ We are always looking for volunteers and contributors to join our important effo
 
 If you believe in our mission, making even a small contribution to the Credibility Coalition goes a long way. The more funding we receive, the greater we can scale, the more folks we can involve and the more data we can generate. 
 
-If you feel inclined to do so, you can donate. If you’d like more details on our funding methodology and process, please visit our [funding page](https://github.com/credcoalition/community-site/wiki/Our-Funding). 
+If you feel inclined to do so, please make a donation. If you’d like more details on our funding methodology and process, please visit our [funding page](https://github.com/credcoalition/community-site/wiki/Our-Funding). 
 
 **Research community**
 
