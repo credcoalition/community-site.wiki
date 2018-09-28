@@ -28,20 +28,20 @@ The Credibility Coalition uses the free service [Expensify](http://www.expensify
 
 Travel expenses that are reimbursable include:
 
-* Transportation (airfare/trains or if driving, mileage using the standard US mileage rate of $.545/mile - if traveling internationally, follow your destination’s official mileage rate)
-* Hotel/Other Lodging (please specify if you are sharing rooms with other travelers)
-* Ground Transportation (taxis, Ubers, parking garage, etc.)
-* Meals
-* Registration Fees
+* Transportation (airfare/trains or if driving, mileage using the standard US mileage rate of $.545/mile - if traveling internationally, follow your destination’s official mileage rate);
+* Hotel/Other Lodging (please specify if you are sharing rooms with other travelers);
+* Ground Transportation (taxis, Ubers, parking garage, etc.);
+* Meals;
+* Registration Fees.
 
 Stipend does not cover:
 
-* First class flights or any premium seats
-* Passport applications or fees 
-* Visa applications
-* Travel insurance
-* Personal entertainment expenses
-* Other expenses not directly related to the business travel
+* First class flights or any premium seats;
+* Passport applications or fees;
+* Visa applications;
+* Travel insurance;
+* Personal entertainment expenses;
+* Other expenses not directly related to the business travel.
 
 **Reimbursement Procedure**
 
