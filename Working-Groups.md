@@ -5,7 +5,7 @@ One of the ways that we like to accomplish things is through our working groups,
 
 * _The UX of Credible Content_ (Chair: Amy Zhang)
 
-* _Health Misinformation_ (Chair: Natalie Gyenes)
+* [_Health Misinformation_](https://github.com/credcoalition/community-site/wiki/Health-Misinformation-Working-Group) (Chair: Natalie Gyenes)
 
 
 ## Working Groups under development
