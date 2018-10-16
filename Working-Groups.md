@@ -3,7 +3,7 @@ One of the ways that we like to accomplish things is through our working groups,
 
 ## Approved working groups
 
-* _The UX of Credible Content_ (Chair: Amy Zhang)
+* [_The UX of Credible Content_](https://github.com/credcoalition/community-site/wiki/UX-of-Credible-Content)  (Chair: Amy Zhang)
 
 * [_Health Misinformation_](https://github.com/credcoalition/community-site/wiki/Health-Misinformation-Working-Group) (Chair: Natalie Gyenes)
 
