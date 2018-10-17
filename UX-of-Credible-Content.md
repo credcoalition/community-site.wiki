@@ -41,7 +41,7 @@ Deliverables will include:
 
 # Duration
 
-This working group is currently scheduled to meet for a 6 month time period: from Oct, 2018 until April, 2019; review of scope and extension to timeline will be reviewed in Feb-Mar 2019 , unless otherwise lengthened. 
+This working group is currently scheduled to meet for a 6 month time period: from Oct, 2018 until April, 2019; review of scope and extension to timeline will be reviewed in Feb-Mar 2019. 
 
 # Success Criteria
  
