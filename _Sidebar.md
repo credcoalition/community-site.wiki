@@ -1,7 +1,7 @@
 * [Home](https://github.com/credcoalition/community-site/wiki)
 * [About](https://github.com/credcoalition/community-site/wiki/About)
    * [Getting Started](https://github.com/credcoalition/community-site/wiki/Getting-Started)
-   * [Policies](https://github.com/credcoalition/community-site/wiki/Policies)
+   * [Code of Ethics and Participation](https://github.com/credcoalition/community-site/wiki/Policies)
    * [Working Drafts](https://github.com/credcoalition/community-site/wiki/Policies-under-Development)
    * [Our Funding](https://github.com/credcoalition/community-site/wiki/Our-Funding)
 * [Research](https://github.com/credcoalition/community-site/wiki/Research)
