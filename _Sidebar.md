@@ -12,6 +12,6 @@
 * [Working Groups](https://github.com/credcoalition/community-site/wiki/Working-Groups)
 * [How to Help](https://github.com/credcoalition/community-site/wiki/How-to-Help)
 * [Official Policies](https://github.com/credcoalition/community-site/wiki/Official-Policies)
-   * [Use of the CredCo Name](https://github.com/credcoalition/community-site/wiki/Credibility-Coalition-Policy:-Use-of-the-CredCo-Name)
+   * [Representation Policy: Use of the CredCo Name](https://github.com/credcoalition/community-site/wiki/Credibility-Coalition-Policy:-Use-of-the-CredCo-Name)
    * [Travel Reimbursement](https://github.com/credcoalition/community-site/wiki/Travel-Reimbursement-Policy)
    * [Annotator Code of Conduct](https://github.com/credcoalition/community-site/wiki/Annotator-Code-of-Conduct)
