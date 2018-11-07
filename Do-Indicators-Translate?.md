@@ -1,7 +1,7 @@
 
 **Chair:** Iria Puyosa
 
-**Members:**  Adrián Pino, Elizabeth Earle, Soledad Arreguez, Iria Puyosa (agregamos a Lucrecia Zalazar de Argentina)
+**Members:** Adrián Pino, Elizabeth Earle, Soledad Arreguez, Lucrecia Zalazar de Argentina
 
 # Mission Statement
 The CredCo Spanish Indicators working group aims to translate, to assess suitability and, as necessary, to suggest the adaptation  of current CC indicators for applying to news in Latin American Spanish media.
