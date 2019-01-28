@@ -10,16 +10,16 @@ The CredCo Misinfosec Working Group (“wg-misinfosec”) aims to develop a fram
 
 Among the operating assumptions of the group will that social and cognitive factors can "scale up and down" within the framework -- facilitating some definitional and procedural crossover in both the construction of a framework for understanding these attacks and in their detection. In this sense scales might be formulated as:
 
-ACTIONS: What are the atomic "actions" in propaganda attacks?
-TACTICS: How do actions combine to form larger events, including more complex actions and "attacks"?
-STRATEGY: How do the instances of attacks and actions combine to form "campaigns".
+* ACTIONS: What are the atomic "actions" in propaganda attacks?
+* TACTICS: How do actions combine to form larger events, including more complex actions and "attacks"?
+* STRATEGY: How do the instances of attacks and actions combine to form "campaigns".
 
 The main objectives or the group will be to:
 
 Define major terms of art at focal points on the scale, with an emphasis on descriptive or procedural rigor;
 Outline the state-of-the-art "Blue Team" options for defense and counter-attack
 
-This blog post from Sara-Jayne does a good job setting the scene.
+This [blog post from Sara-Jayne](overcognition.com/2018/12/06/practical-influence-operations/) does a good job setting the scene.
 
 _Ratified by acclamation, January 10, 2019_
 
