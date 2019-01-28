@@ -9,6 +9,8 @@ One of the ways that we like to accomplish things is through our working groups,
 
 * [_Do Indicators Translate?_](https://github.com/credcoalition/community-site/wiki/Do-Indicators-Translate%3F-The-Spanish-English-Edition)  (Chair: Iria Puyosa, English and Spanish)
 
+* [_MisinfoSec_](https://github.com/credcoalition/community-site/wiki/MisinfoSec) (Co-Chairs: Sara-Jayne Terp, Christopher R. Walker)
+
 ## Working Groups under development
 
 * _Economics of Misinformation_ 
