@@ -11,6 +11,8 @@ One of the ways that we like to accomplish things is through our working groups,
 
 * [_MisinfoSec_](https://github.com/credcoalition/community-site/wiki/MisinfoSec-(The-Intersection-of-Misinformation-and-InfoSec)) (Co-Chairs: Sara-Jayne Terp, Christopher R. Walker)
 
+* [_Credibility Literacy 101_](https://github.com/credcoalition/community-site/wiki/Credibility-Literacy-101) (Chair: Sarah Morris)
+
 ## Working Groups under development
 
 * _Economics of Misinformation_ 
