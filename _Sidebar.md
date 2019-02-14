@@ -1,5 +1,5 @@
 * [Home](https://github.com/credcoalition/community-site/wiki)
-* [About](https://github.com/credcoalition/community-site/wiki/About)
+* About
    * [Getting Started](https://github.com/credcoalition/community-site/wiki/Getting-Started)
    * [Code of Ethics and Participation](https://github.com/credcoalition/community-site/wiki/Code-of-Ethics-and-Participation)
    * [Working Drafts](https://github.com/credcoalition/community-site/wiki/Policies-under-Development)
