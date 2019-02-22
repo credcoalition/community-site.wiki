@@ -2,9 +2,7 @@
 
 **Members:** Wafaa Heikal, Emily Ndulue
 
-External participants (main participation in different working group, non-voting status): George Linzer
-
-_Past members_: Rick Weiss, Emmanuel Vincent
+_Past members_: Rick Weiss, Emmanuel Vincent, George Linzer
 
 
 # Mission Statement
