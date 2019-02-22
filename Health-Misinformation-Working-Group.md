@@ -1,9 +1,10 @@
 **Co-chairs:** Nat Gyenes and Adi Cohen
 
-**Members:** Scott Hale, Wafaa Heikal, Ahmed Medien, An Xiao Mina, Emily Ndulue, Aviv Ovadya, Emmanuel Vincent, Rick Weiss
+**Members:** Wafaa Heikal, Emily Ndulue
 
 External participants (main participation in different working group, non-voting status): George Linzer
 
+_Past members_: Rick Weiss, Emmanuel Vincent
 
 
 # Mission Statement
