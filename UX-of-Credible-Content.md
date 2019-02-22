@@ -3,7 +3,7 @@
 
 **Members:**  Annette Greiner, George Linzer, Humphrey Obuobi, Cedar Milazzo, Bill Skeet, Dilrukshi Gamage
 
-_Past Members:_ Makaela Stephens, Sandro Hawke, Hasan Diwan
+_Past Members:_ Makaela Stephens
 
 # Mission Statement
 
