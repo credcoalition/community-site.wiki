@@ -1,6 +1,6 @@
 **Co-chairs:** Sara-Jayne Terp, Christopher R. Walker
 
-**Members:** Olya Gurevich, Courtney Crooks
+**Members:** Olya Gurevich, Courtney Crooks, John Gray
 
 # Mission Statement
 The CredCo Misinfosec Working Group (“wg-misinfosec”) aims to develop a framework for the understanding of organized communications attacks (disinformation, misinformation and network propaganda). Specifically we would like to promote a more formal and rigorous treatment of
