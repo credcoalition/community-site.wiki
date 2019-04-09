@@ -13,16 +13,13 @@ One of the ways that we like to accomplish things is through our working groups,
 
 * [_Credibility Literacy 101_](https://github.com/credcoalition/community-site/wiki/Credibility-Literacy-101) (Chair: Sarah Morris)
 
+* [_Responding to Memes and Images_](https://github.com/credcoalition/community-site/wiki/Responding-to-Memes-and-Images) (Chair: Oren Levine)
+
 ## Working Groups under development
 
 * _Economics of Misinformation_ 
 
-* _Credibility Literacy 101_
-
-* _Analysing Images and Memes_ 
-
 * _Brainstorming Positive Indicators and Metrics for the Internet_ 
-
 
 
 ## Structure (How Working Groups Work) - September 2018
