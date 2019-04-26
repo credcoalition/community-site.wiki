@@ -1,6 +1,6 @@
-**Chair:** Sarah Morris 
+**Co-Chairs:** Sarah Morris and Hyunjin Seo
 
-**Members:** Mike Kanin, Connie Moon Sehat
+**Members:** Mike Kanin, Avery Davis-Roberts, Connie Moon Sehat
 
 # Mission Statement
 The CredCo Credibility Literacy 101 working group aims to develop resources, tutorials, and curriculum to help people both make sense of the media literacy education landscape and to utilize other CredCo resources in educational settings.
