@@ -5,7 +5,7 @@ One of the ways that we like to accomplish things is through our working groups,
 
 * [_The UX of Credible Content_](https://github.com/credcoalition/community-site/wiki/UX-of-Credible-Content)  (Chair: Amy Zhang)
 
-* [_Health Misinformation_](https://github.com/credcoalition/community-site/wiki/Health-Misinformation-Working-Group) (Chairs: Natalie Gyenes and Adi Cohen)
+* [_Health Misinformation_](https://github.com/credcoalition/community-site/wiki/Health-Misinformation-Working-Group) (Co-Chairs: Natalie Gyenes and Adi Cohen)
 
 * [_Do Indicators Translate?_](https://github.com/credcoalition/community-site/wiki/Do-Indicators-Translate%3F-The-Spanish-English-Edition)  (Chair: Iria Puyosa, English and Spanish)
 
