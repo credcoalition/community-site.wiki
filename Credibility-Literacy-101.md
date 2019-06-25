@@ -2,7 +2,7 @@
 
 **Members:** Avery Davis-Roberts, Scott Appling
 
-**Alumni:** Sarah Morris
+**Alumna:** Sarah Morris
 
 # Mission Statement
 The CredCo Credibility Literacy 101 working group will explore the media literacy education landscape by both mapping and analyzing key components of U.S. and international organizations working at the intersection of media literacy and civic engagement. We aim to identify interesting patterns, to highlight potential research gaps, and to make policy recommendations. 
