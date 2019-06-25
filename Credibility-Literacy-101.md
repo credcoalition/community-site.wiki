@@ -1,6 +1,7 @@
 **Co-Chairs:** Hyunjin Seo, Andrea Bras
 
 **Members:** Avery Davis-Roberts, Scott Appling
+
 **Alumni:** Sarah Morris
 
 # Mission Statement
