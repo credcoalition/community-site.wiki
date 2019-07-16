@@ -1,6 +1,6 @@
-**Co-chairs:** Nat Gyenes and Adi Cohen
+**Chair:** Adi Cohen
 
-**Members:** Wafaa Heikal, Emily Ndulue
+**Members:** Wafaa Heikal, Emily Ndulue, Nat Gyenes
 
 _Past members_: Rick Weiss, Emmanuel Vincent, George Linzer
 
