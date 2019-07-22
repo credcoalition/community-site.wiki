@@ -19,11 +19,15 @@ The main objectives or the group will be to:
 Define major terms of art at focal points on the scale, with an emphasis on descriptive or procedural rigor;
 Outline the state-of-the-art "Blue Team" options for defense and counter-attack
 
-This [blog post from Sara-Jayne](http://overcognition.com/2018/12/06/practical-influence-operations/) does a good job setting the scene.
-
 _Ratified by acclamation, January 10, 2019_
 
-_Updated status_: This [blog post](https://medium.com/@credibilitycoalition/misinfosec-framework-99e3bff5935d) tells you where we are in Summer 2019.
+## Resources
+
+Here are some [resources](https://github.com/credcoalition/community-site/wiki/MisinfoSec-WG-Resources) you may find useful.
+
+This [blog post from Sara-Jayne](http://overcognition.com/2018/12/06/practical-influence-operations/) does a good job setting the scene.
+
+This [blog post](https://medium.com/@credibilitycoalition/misinfosec-framework-99e3bff5935d) tells you where we are in Summer 2019.
 
 # Scope and Deliverables
 Definitions and examples at all scales of the misinfosec domain.
