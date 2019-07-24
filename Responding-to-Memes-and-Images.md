@@ -1,46 +1,58 @@
 **Chair(s)**: Oren Levine
 
-**Members**: Astudestra Ajengrastri, Hannah Ojo
+**Members**: Tim Weninger, Wafaa Heikal, Astudestra Ajengrastri
 
-_External participants (main participation in different working group, non-voting status)_: 
-Wafaa Heikal 
 
 # Mission Statement
-The CredCo Responses to Images and Memes Working Group aims to develop guidelines to help journalists and other media professionals craft informed responses to false and misleading visuals. We will do this by creating taxonomies and tools to identify intended and possible audiences and effects of false and misleading content, with a focus on images, memes, and other content with strong emotional appeal.
+The CredCo _Responses to Images and Memes Working Group_ aims to develop guidelines to help media outlets and platforms craft informed responses to false and misleading visuals. We will do this by focusing on three design challenges:
+* How might we classify and annotate images/memes in a consistent way that takes account of  context and content?
+* How might we rate the potential impact of images/memes on target audiences so that solutions can focus on the most “serious” cases?
+* How might we make the context of misleading/false images more visible to people?
+
+We aim to develop a common language for describing images and memes that can guide development of automated and human responses to false, misleading, and otherwise harmful content. For false and misleading images, we focus on context out of the conclusion that many, if not most, misleading images and memes are unaltered images presented in a misleading context. By providing accurate information about the true context of these visuals, we hope to mitigate the negative effects of their spread. By providing guidance on impact and audiences, we hope to provide tools for prioritizing cases where the impact and/or potential harm are greater.
 
 # Scope and Deliverables
-The working group will focus on understanding the context in which faked, misleading, or out of context images appear, and their intended or possible audiences and impact. This scope does not include verification and debunking. We recognize that in some cases the truth or falsity of content is besides the point, when the intended effect is to amplify existing emotions and attitudes.  https://knowyourmeme.com/memes/events/not-intended-to-be-a-factual-statement 
+The working group will focus on developing a taxonomy and set of indicators that can be used to classify and characterize online images and memes. This includes an understanding of the context in which faked, misleading, or out of context images appear, and how that may differ from the context of the source images themselves. This scope may include verification and other investigation. We recognize that in some cases the truth or falsity of content is besides the point, when the intended effect is to amplify existing emotions and attitudes.  https://knowyourmeme.com/memes/events/not-intended-to-be-a-factual-statement 
 
-We recognize that both intention (in terms of intended audiences) and effective responses are difficult outcomes to define and measure.  At the same time, these outcomes are important to a practitioner-based approach; in creating a working group that collaborates with academics and other researchers, we hope to tackle these complex aspects in thoughtful, but practical ways. 
+Our goal is not “debunking” or making judgements about “truth” or “accuracy.” Instead, we will focus on providing platforms, researchers, and consumers with accurate information about the context,sources, and possible impact of the visuals they encounter, so that they can make informed judgements about content they consume.
+
+We will take a practitioner-based approach, collaborating with academics and other researchers in hopes of tackling these complex challenges in thoughtful, but practical ways. 
 
 The working group activities may include:
 * Collecting examples of false and misleading visual content 
-* Identifying patterns in messages, images, and formats
-* Mapping false and misleading content to social and political context in selected countries (e.g. extremist movements and networks, elections, ethnic conflicts, political controversies)
-* Reviewing research in image analysis and human response to messages and propaganda, among other topics
+* Identifying a taxonomy and indicators for classifying messages, images, and formats for further analysis and response
+* Consulting and partnering with existing groups that collect, analyze, and categorize images and memes
+* Identifying patterns and trends related to a specific project or event, for example incitement / stereotyping / hate speech around US 2020 elections
+* Regular review of research in image analysis and classification and human response to messages and propaganda, among other topics
 
 First deliverables will include:
 * Collecting examples of memes and images in different contexts and describing/classifying them richly 
-* Kickoff workshop (location TBD) 
-* A blog post for CredCo detailing our work and findings
-* Research review of existing work in this area
+* Kickoff workshop (completed at CredConX Cambridge) 
+* Blog post for CredCo detailing our work and findings
+* Regular reviews of existing work in this area
+* Guidelines for media outlets and platforms to categorize and annotate visual content, including false and misleading images and memes
+* Proposed additions and edits to the W3C Credibility Signals draft for Images
 
 Future deliverables will include:
-* Guidelines for media professionals to classify false and misleading visual content by audience and intended effect
-* Best practices for crafting responses or counter-messaging in different categories, understanding that sometimes the best response may be no response
+* Guidelines for media outlets and platforms to identify and communicate the context of false and misleading visual content 
+* Guidelines for media outlets and platforms to assess the audience impact of images and memes, with consideration for specific cultural and regional details
+* Proposals for tactical programs to counter false and misleading content related to specific events where there is higher risk for harm from disinformation (elections, terrorist incidents)
+* Suggestions for implementation of signals in Claim Review schema to reflect document image/meme context
 
 # Duration
-This working group is currently scheduled to meet for a 6-month time period: from April 2019 - September 2019; review of scope and extension to timeline will be reviewed in August 2019.
+This working group is currently scheduled to meet for a 9-month time period: from April 2019 - December 2019; review of scope and extension to timeline will be reviewed in November 2019.
+
 
 # Success Criteria
 Timely delivery of the products mentioned above, participation in working groups, positively contributing to working group discussions and actively sharing findings with the broader CredCo community are indicators of success.
+
 
 # Milestones
 * Review and approval of charter and determine group and individual deliverables
 * Working group kickoff event 
 * Collection of sample content from at least five countries
 * Submission of initial guidelines and best practices
-* Submission of blog post to CredCo
+* Submission of blog post to CredCo.
 
 # Confidentiality
 All of our working documents will be kept private for the 6-month duration of this working group. We will produce public-facing summaries that can be shared with the wider CredCo community. You should be okay with public attribution of your work in the form of blog posts or publications.
