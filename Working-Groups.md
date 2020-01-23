@@ -79,7 +79,7 @@ However, it is a bit of a commitment to be involved in a working group, so for t
 
 **Q: What if i know someone who isn’t part of CredCo but wants to become involved?**
 
-Great!  We think this is a wonderful way to get involved with the  community. They need to go through a simple orientation process to get started, which includes a review of our [Community Policies](https://github.com/credcoalition/community-site/wiki/Policies).  Please connect that person to Dwight who will get them set up in orientation.  If there’s nothing set up on the horizon, you can also quickly learn how to do one and do the orientation yourself.
+Great!  We think this is a wonderful way to get involved with the  community. They need to go through a simple orientation process to get started, which includes a review of our [Community Policies](https://github.com/credcoalition/community-site/wiki/Policies).  Please connect that person to hello@credibilitycoalition.org who will get them set up in orientation.  If there’s nothing set up on the horizon, you can also quickly learn how to do one and do the orientation yourself.
 
 
 
