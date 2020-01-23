@@ -7,19 +7,26 @@ One of the ways that we like to accomplish things is through our working groups,
 
 * [_Health Misinformation_](https://github.com/credcoalition/community-site/wiki/Health-Misinformation-Working-Group) (Chair: Adi Cohen)
 
-* [_Do Indicators Translate?_](https://github.com/credcoalition/community-site/wiki/Do-Indicators-Translate%3F-The-Spanish-English-Edition)  (Chair: TBD, English and Spanish)
-
-* [_MisinfoSec_](https://github.com/credcoalition/community-site/wiki/MisinfoSec-(The-Intersection-of-Misinformation-and-InfoSec)) (Co-Chairs: Sara-Jayne Terp, Christopher R. Walker, John Gray)
+* [_MisinfoSec_](https://github.com/credcoalition/community-site/wiki/MisinfoSec-(The-Intersection-of-Misinformation-and-InfoSec)) (Co-Chairs: Sara-Jayne Terp, Christopher R. Walker)
 
 * [_Credibility Literacy_](https://github.com/credcoalition/community-site/wiki/Credibility-Literacy) (Co-Chairs: Hyunjin Seo, Andrea Bras)
 
-* [_Responding to Memes and Images_](https://github.com/credcoalition/community-site/wiki/Responding-to-Memes-and-Images) (Chair: Oren Levine)
+* [_Responding to Memes and Images_](https://github.com/credcoalition/community-site/wiki/Responding-to-Memes-and-Images) (Chair: TBD)
 
-## Working Groups under development
+### Former Working Groups
+
+* [_Do Indicators Translate?_](https://github.com/credcoalition/community-site/wiki/Do-Indicators-Translate%3F-The-Spanish-English-Edition)  (Chair: Iria Puyosa, English and Spanish)
+
+
+### Working Groups under development
 
 * _Economics of Misinformation_ 
 
 * _Brainstorming Positive Indicators and Metrics for the Internet_ 
+
+
+
+
 
 
 ## Structure (How Working Groups Work) - September 2018
