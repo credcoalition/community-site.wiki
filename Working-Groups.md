@@ -5,15 +5,15 @@ One of the ways that we like to accomplish things is through our working groups,
 
 * [_The UX of Credible Content_](https://github.com/credcoalition/community-site/wiki/UX-of-Credible-Content)  (Chair: Amy Zhang)
 
-* [_Health Misinformation_](https://github.com/credcoalition/community-site/wiki/Health-Misinformation-Working-Group) (Chair: Adi Cohen)
-
-* [_MisinfoSec_](https://github.com/credcoalition/community-site/wiki/MisinfoSec-(The-Intersection-of-Misinformation-and-InfoSec)) (Co-Chairs: Sara-Jayne Terp, Christopher R. Walker)
-
 * [_Credibility Literacy_](https://github.com/credcoalition/community-site/wiki/Credibility-Literacy) (Co-Chairs: Hyunjin Seo, Andrea Bras)
 
 * [_Responding to Memes and Images_](https://github.com/credcoalition/community-site/wiki/Responding-to-Memes-and-Images) (Chair: TBD)
 
 ### Former Working Groups
+
+* [_MisinfoSec_](https://github.com/credcoalition/community-site/wiki/MisinfoSec-(The-Intersection-of-Misinformation-and-InfoSec)) (Co-Chairs: Sara-Jayne Terp, Christopher R. Walker)
+
+* [_Health Misinformation_](https://github.com/credcoalition/community-site/wiki/Health-Misinformation-Working-Group) (Chair: Adi Cohen)
 
 * [_Do Indicators Translate?_](https://github.com/credcoalition/community-site/wiki/Do-Indicators-Translate%3F-The-Spanish-English-Edition)  (Chair: Iria Puyosa, English and Spanish)
 
