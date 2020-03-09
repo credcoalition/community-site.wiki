@@ -29,7 +29,7 @@ One of the ways that we like to accomplish things is through our working groups,
 
 
 
-## Structure (How Working Groups Work) - September 2018
+## Structure (How Working Groups Work) - March 2020 update
 
 ### Purpose
 
@@ -41,7 +41,7 @@ Community Groups are small working groups around themes that are inherently inte
 
 You need a charter, with these elements:
 * At least two people to propose
-* Define a theme/question, 6-month time frame (renewable), and one of the following outputs:
+* Define a theme/question, 6 to 9-month time frame, and one of the following outputs:
     * CredCo blog post
     * Paper for journal/outlet
     * Grant/Project proposal to submit to funders or a microgrant
@@ -64,9 +64,13 @@ Submit a draft charter that includes the details above to the Research Community
 
 That’s expected!  We just think you need a clear topic/direction to begin; allow people to join or provide input to the agenda; and have a clear output to keep momentum.  But if things evolve, you can request to change your charter.
 
-**Q: What if have a different output in mind than those you listed above?**
+**Q: What if we have a different output in mind than those you listed above?**
 
 Lovely! Propose it.
+
+**Q: What if we want to have our working group live longer than the initial proposed timeframe?**
+
+If people would like to continue on working on the theme after the completion of the deliverables, that's great. Just create a new charter, with new deliverables.  The reason we no longer have indefinite working groups is because we realized that it's good to allow people time and space to step back and decide if they want to recommit; it's a recognition that working groups are a lot of work for those involved.
 
 **Q: What if i want to be part of more than one working group?**
 
