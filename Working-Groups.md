@@ -20,7 +20,7 @@ One of the ways that we like to accomplish things is through our working groups,
 
 ### Working Groups under development
 
-* _Economics of Misinformation_ 
+* [_Economics of Misinformation_](https://github.com/credcoalition/community-site/wiki/Economics-of-Misinformation-Working-Group) (Chair: Cedar Milazzo)
 
 * _Brainstorming Positive Indicators and Metrics for the Internet_ 
 
