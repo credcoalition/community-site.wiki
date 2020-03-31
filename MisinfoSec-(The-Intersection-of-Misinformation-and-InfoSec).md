@@ -1,4 +1,6 @@
-**Co-chairs:** Sara-Jayne Terp, Christopher R. Walker, John Gray
+**Co-chairs:** Sara-Jayne Terp, Christopher R. Walker
+
+**Former Co-chair:** John Gray
 
 **Members:** Olya Gurevich, Courtney Crooks, Pablo Breuer, Chau Tong, David Black
 
