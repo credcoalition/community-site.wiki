@@ -78,7 +78,7 @@ That’s nice to know that you are so interested. And it's fine to listen into S
 
 However, it is a bit of a commitment to be involved in a working group, so for this first go-round, we ask you to choose one to be connected with officially -- which you'll sign on officially with your chairs, by the way.   
 
-(You can also ask Connie if there's special consideration possible.)
+(You can also ask Scott if there's special consideration possible.)
 
 
 **Q: What if i know someone who isn’t part of CredCo but wants to become involved?**
