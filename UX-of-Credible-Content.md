@@ -1,9 +1,9 @@
 
 **Chair:**    Amy X. Zhang
 
-**Members:**  Annette Greiner, George Linzer, Humphrey Obuobi, Cedar Milazzo, Bill Skeet, Dilrukshi Gamage
+**Members:**  Annette Greiner, George Linzer, Humphrey Obuobi, Cedar Milazzo, Dilrukshi Gamage
 
-_Past Members:_ Makaela Stephens
+_Past Members:_ Makaela Stephens, Bill Skeet
 
 # Mission Statement
 
