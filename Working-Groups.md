@@ -9,6 +9,8 @@ One of the ways that we like to accomplish things is through our working groups,
 
 * [_Responding to Memes and Images_](https://github.com/credcoalition/community-site/wiki/Responding-to-Memes-and-Images) (Chair: TBD)
 
+* [_Economics of Misinformation_](https://github.com/credcoalition/community-site/wiki/Economics-of-Misinformation-Working-Group) (Chair: Cedar Milazzo)
+
 ### Former Working Groups
 
 * [_MisinfoSec_](https://github.com/credcoalition/community-site/wiki/MisinfoSec-(The-Intersection-of-Misinformation-and-InfoSec)) (Co-Chairs: Sara-Jayne Terp, Christopher R. Walker)
@@ -19,8 +21,6 @@ One of the ways that we like to accomplish things is through our working groups,
 
 
 ### Working Groups under development
-
-* [_Economics of Misinformation_](https://github.com/credcoalition/community-site/wiki/Economics-of-Misinformation-Working-Group) (Chair: Cedar Milazzo)
 
 * _Brainstorming Positive Indicators and Metrics for the Internet_ 
 
